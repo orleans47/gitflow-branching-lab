@@ -25,6 +25,9 @@ class UserManager:
             user for user, info in self.users.items()
             if info["active"]
         ]
+    def user_authentication(self):
+	"""Authenticates the user"""
+	return self.users.status
 
 if __name__ == "__main__":
     manager = UserManager()
