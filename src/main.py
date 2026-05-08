@@ -18,13 +18,7 @@ class UserManager:
     def get_user(self, username):
         """Retrieve user information"""
         return self.users.get(username, None)
-
-    def list_users(self):
-        """List all active users"""
-        return [
-            user for user, info in self.users.items()
-            if info["active"]
-        ]
+	
 
 if __name__ == "__main__":
     manager = UserManager()
